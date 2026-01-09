@@ -1,0 +1,1 @@
+console.log('IQ Quiz loaded');
